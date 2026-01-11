@@ -45,7 +45,8 @@ Email：<jinghan@jlu.edu.cn>
 ---
 
 ## News
-
+- 2026.1.11：课题组论文“Energy management strategy of fuel cell electric vehicles using learning-based EMPC”被期刊IEEE Transactions on Industry Applications接收(20250704投稿；20250823大修；20251108小修；20260109接收)。
+- 2026.1.11：课题组获批吉林省重点研发项目资助，项目名称为“高比例新能源微电网构网型逆变器稳定控制与并离网快速平滑切换策略研究”。
 - 2025.11.18：生成学术主页。  
 
 ---
