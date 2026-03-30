@@ -6,6 +6,9 @@ permalink: /publications/
 
 # 📝 **Papers**
 
+## **2026**
+[1] **Cui Jinghan**, Hou Shengyan, Zhu Zheng, Liu Yuqi, Gao Jinwu. Energy Management Strategy of Fuel Cell Electric Vehicles Using Learning-Based EMPC[J]. IEEE Transactions on Industry Applications, 2026.
+
 ## **2025**
 [1] **Cui Jinghan**, Gao Jinwu, Liu Xiangjie, Liu Yuqi, Yu Shuyou. A characterization method of terminal ingredients for nonlinear MPC using value-based reinforcement learning[J]. *Automatica*, 2026, 183: 112574. (中科院2区，控制理论顶刊)
 
